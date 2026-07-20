@@ -1,0 +1,7 @@
+obj
+bin
+*.suo
+/.vs/
+desktop.ini
+licenses.licx
+licenses.licx.bak
